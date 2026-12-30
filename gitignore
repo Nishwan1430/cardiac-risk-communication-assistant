@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+pytorch_model*
+models/
+checkpoints/
+
+# Data files (uncomment if you do not want to upload datasets)
+# *.csv
+# *.xlsx
+# *.parquet
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
